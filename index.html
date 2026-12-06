@@ -1,185 +1,79 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kanwal | Creative Designer</title>
-  <link rel="stylesheet" href="style.css">
-  
-  <!-- Fonts & Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta name="description" content="Kanwal Dhillon's early-career UX/UI portfolio. Explore university website and app case studies, original project screens, and Figma interface designs.">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Kanwal Dhillon — UX/UI &amp; Web Design</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="projects.js" defer></script>
+  <script src="app.js" defer></script>
 </head>
 <body>
-
-  <!-- Navbar -->
-  <header class="navbar">
-    <div class="logo">Portfolio<span>.</span></div>
-    <nav class="nav-links">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#portfolio">Work</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <!-- Resume Link (Looking inside 'resume' folder) -->
-    <a href="Kanwalpreet-Kaur-Dhillon-Resume-main2.pdf" class="btn-resume" download>Resume <i class="fas fa-download"></i></a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="#" aria-label="Kanwal Dhillon, home"><span class="monogram">k.</span><span>Kanwal Dhillon<span class="brand-sub">UX/UI &amp; web design</span></span></a>
+    <nav aria-label="Main navigation"><a href="#work">Work <span class="nav-count">02</span></a><a href="#about">About</a><a class="nav-contact" href="#contact">Let's connect <span aria-hidden="true">↗</span></a></nav>
   </header>
-
-  <!-- Hero Section -->
-  <section id="home" class="hero">
-    <div class="hero-img-container">
-      <div class="blob-bg"></div> 
-      <img src="k1.jpeg" alt="Kanwal Profile Picture" class="hero-img">
-    </div>
-
-    <div class="hero-content">
-      <span class="hero-badge">Creative Designer</span>
-      <h1>Bringing Ideas to <br><span>Visual Life.</span></h1>
-      <p>I am a designer & developer who builds clean, creative, and user-friendly digital experiences. Expert in Figma, Adobe Suite, and Frontend Code.</p>
-      
-      <div class="cta-group">
-        <a href="#portfolio" class="btn-primary">View My Work</a>
-        <a href="#contact" class="btn-resume" style="background:transparent; color:#333; border:1px solid #ddd;">Contact Me</a>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> BCIS graduate · Abbotsford, BC</p>
+        <h1 id="hero-title">A practical mind.<br>A <span class="serif">design</span><br>direction.</h1>
+        <p class="hero-intro">Hi, I'm Kanwal. I'm moving into UX/UI and web design, building on what I've learned through university websites and apps.</p>
+        <a class="button dark" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+        <p class="hero-note">Early-career perspective. Real project work.</p>
       </div>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="about">
-    <div class="section-header">
-      <h2>About Me</h2>
-    </div>
-
-    <div class="about-grid">
-      <div class="about-text">
-        <p><strong>Hi, I'm Kanwal.</strong> I have a passion for turning complex problems into simple, beautiful designs.</p>
-        <p>With a background in both design arts and technology, I understand how to make things look good and work well. I specialize in <strong>Editorial Design</strong> and <strong>Web Interfaces</strong>.</p>
-        <p>When I'm not designing in Figma or coding in VS Code, I'm exploring new layout trends and improving my craft.</p>
+      <div class="hero-panel" aria-label="A portfolio built around clarity, structure, and reflection">
+        <div class="panel-top"><span>MY DESIGN DIRECTION</span><span aria-hidden="true">✳</span></div>
+        <div class="panel-title">From systems<br>to <em>experiences.</em></div>
+        <div class="direction-line"><span>01</span><div><strong>Understand the task</strong><small>Start with the problem.</small></div><span aria-hidden="true">↗</span></div>
+        <div class="direction-line"><span>02</span><div><strong>Make the next step clear</strong><small>Connect structure and screens.</small></div><span aria-hidden="true">↗</span></div>
+        <div class="direction-line"><span>03</span><div><strong>Keep learning</strong><small>Reflect, test, and improve.</small></div><span aria-hidden="true">↗</span></div>
+        <div class="panel-bottom"><span class="tiny-dots" aria-hidden="true">● ● ○</span><span>A growing practice, grounded in evidence.</span></div>
       </div>
-
-      <div class="skills-wrapper">
-        <h3>My Toolkit</h3>
-        <div class="skill-category">
-          <span class="skill-title"><i class="fas fa-pencil-ruler"></i> Design</span>
-          <div class="skill-tags">
-            <span class="tag">Figma</span>
-            <span class="tag">Adobe Photoshop</span>
-            <span class="tag">Adobe Illustrator</span>
-            <span class="tag">InDesign</span>
-          </div>
-        </div>
-        <div class="skill-category">
-          <span class="skill-title"><i class="fas fa-code"></i> Development</span>
-          <div class="skill-tags">
-            <span class="tag">VS Code</span>
-            <span class="tag">HTML5/CSS3</span>
-            <span class="tag">GitHub</span>
-            <span class="tag">WordPress</span>
-          </div>
-        </div>
+    </section>
+    <div class="intro-strip"><div class="wrap strip-inner"><span>Websites &amp; applications</span><span class="strip-separator" aria-hidden="true">✳</span><span>University projects</span><span class="strip-separator" aria-hidden="true">✳</span><span>Learning through making</span></div></div>
+    <section id="work" class="work-section wrap" aria-labelledby="work-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / SELECTED WORK</p><h2 id="work-title">Projects with a <span class="serif">story.</span></h2></div><p>Explore the brief, the interface, and what<br class="desktop-break"> each project can teach me about design.</p></div>
+      <div class="work-controls"><div class="filters" role="group" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true">All work <span>02</span></button><button type="button" data-filter="web" aria-pressed="false">Web</button><button type="button" data-filter="app" aria-pressed="false">App</button></div><p id="project-count" aria-live="polite">Showing 2 projects</p></div>
+      <div class="project-list">
+        <article class="project-card" data-type="web">
+          <a class="project-visual campus-visual" href="#project/campus-store" data-project="campus-store" aria-label="Open Campus Store case study"><span class="visual-label">WEB APPLICATION</span><img src="assets/campus-store.png" alt="Original Campus Store home screen with Browse Catalog and My Orders actions" width="1920" height="1200" loading="lazy"><span class="visual-footer">Original university project screen <span aria-hidden="true">↗</span></span></a>
+          <div class="project-info"><div class="project-meta"><span>01</span><span>COMP 351 · UNIVERSITY PROJECT</span></div><h3>Campus Store</h3><p class="project-subtitle">A starting point for a clear shopping journey.</p><p class="project-description">A university web application for products, categories, and orders. A look at how navigation and customer tasks come together on the home screen.</p><div class="tags"><span>Spring Boot</span><span>Thymeleaf</span><span>Web interface</span></div><a class="text-link" href="#project/campus-store" data-project="campus-store">Explore case study <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card" data-type="app">
+          <a class="project-visual airline-visual" href="#project/airline-reservation" data-project="airline-reservation" aria-label="Open Airline Reservation case study"><span class="visual-label">DESKTOP APPLICATION</span><img src="assets/airline-reservation.png" alt="Original Airline Reservation app showing flight search, ticket booking, reservation actions, and passenger output" width="1920" height="1200" loading="lazy"><span class="visual-footer">Original university project screen <span aria-hidden="true">↗</span></span></a>
+          <div class="project-info"><div class="project-meta"><span>02</span><span>COMP 371 · TEAM PROJECT</span></div><h3>Airline Reservation</h3><p class="project-subtitle">Connecting system logic to a booking experience.</p><p class="project-description">A Java Swing application for flight search and reservations. My documented contribution connects operation contracts, class design, and Java implementation.</p><div class="tags"><span>Java Swing</span><span>System design</span><span>App interface</span></div><a class="text-link" href="#project/airline-reservation" data-project="airline-reservation">Explore case study <span aria-hidden="true">↗</span></a></div>
+        </article>
       </div>
-    </div>
-  </section>
-
-  <!-- Portfolio Section -->
-  <section id="portfolio" class="portfolio">
-    <div class="section-header">
-      <h2>Selected Works</h2>
-    </div>
-
-    <div class="portfolio-grid">
-
-      <!-- NEW PROJECT: Magazine -->
-      <div class="project-card">
-        <div class="card-image">
-           <!-- Placeholder Icon (You can replace this with an <img> tag later) -->
-           <i class="fas fa-book-open" style="font-size: 5rem; color: #e91e63;"></i>
-        </div>
-        <div class="card-info">
-          <h3>Fictopia - Fraser Cronica</h3>
-          <p><strong>Role: Designer</strong><br>Designed editorial layouts and visual elements for Edition 2 of the magazine.</p>
-          <!-- Link to the PDF in the MAIN folder -->
-          <a href="Edition 2 (1).pdf" target="_blank" class="project-link">Read Magazine <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-
-      <!-- Project 1 -->
-      <div class="project-card">
-        <div class="card-image">
-          <img src="ridgeline.png" alt="Ridgeline Project">
-        </div>
-        <div class="card-info">
-          <h3>Ridgeline Clothing</h3>
-          <p>Modern e-commerce UI design focusing on user experience and retail conversion.</p>
-          <a href="https://www.figma.com/design/ueKKGWCNTMx5a0JwkDJmp5/Wireframe-for-comp-350-Ridgeline" target="_blank" class="project-link">View Design <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-
-      <!-- Project 2 -->
-      <div class="project-card">
-        <div class="card-image">
-          <img src="sportiator.jpeg" alt="Sportiator">
-        </div>
-        <div class="card-info">
-          <h3>Sportiator</h3>
-          <p>Tournament website design and branding. Created primarily using Figma and Adobe Suite.</p>
-          <a href="https://www.figma.com/design/Otpisvkd6M0BIFLrEMwLyP/Sportiator" target="_blank" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-
-      <!-- Project 3 -->
-      <div class="project-card">
-        <div class="card-image">
-          <img src="volunteering.png" alt="Volunteering">
-        </div>
-        <div class="card-info">
-          <h3>Volunteer Hub</h3>
-          <p>Community connection platform. Features a clean, accessible layout for all ages.</p>
-          <a href="https://www.figma.com/design/1Yk1vf5OVoMRf6LDS2EB1B/Volunteer" target="_blank" class="project-link">View Prototype <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="contact">
-    <h2>Let's Work Together</h2>
-    <p>Have a project in mind? I'd love to hear about it.</p>
-    <a href="mailto:kanwaldhillon.9cis@gmail.com" class="btn-primary">Say Hello</a>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <div class="footer-content">
-      <div class="footer-left">
-        <h3>Portfolio<span>.</span></h3>
-        <p>A dedicated designer and developer crafting beautiful digital experiences. Always aiming higher.</p>
-      </div>
-      
-      <div class="footer-right">
-        <h4>Connect Info</h4>
-        <div class="contact-list">
-          <a href="mailto:kanwaldhillon.9cis@gmail.com" class="contact-item">
-            <i class="fas fa-envelope"></i> kanwaldhillon.9cis@gmail.com
+      <div class="work-note"><span aria-hidden="true">↳</span><p>These studies use original project screens and available documents. Personal reflections still to be added are clearly marked.</p></div>
+      <noscript><p class="notice">Enable JavaScript to open the interactive case studies. The original project screens, about section, and contact links remain available here.</p></noscript>
+      <div class="design-explorations" aria-labelledby="explorations-title">
+        <div class="explorations-heading"><div><p class="eyebrow">MORE INTERFACE WORK</p><h3 id="explorations-title">From ideas to <span class="serif">Figma.</span></h3></div><p>Explore the original design files.</p></div>
+        <div class="exploration-grid">
+          <a class="exploration-card" href="https://www.figma.com/design/ueKKGWCNTMx5a0JwkDJmp5/Wireframe-for-comp-350-Ridgeline" target="_blank" rel="noopener noreferrer">
+            <div class="exploration-art ridgeline-art"><img src="assets/ridgeline.png" width="133" height="37" alt="Ridgeline project wordmark" loading="lazy"></div>
+            <div class="exploration-copy"><p class="eyebrow">E-COMMERCE UI · COMP 350</p><h4>Ridgeline Clothing</h4><p>An e-commerce interface design from my existing portfolio.</p><span class="text-link">Open Figma design <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></span></div>
           </a>
-          <a href="tel:+16725884722" class="contact-item">
-            <i class="fas fa-phone"></i> 672-588-4722
-          </a>
-          <a href="https://github.com/KanwalDhillon" target="_blank" class="contact-item">
-            <i class="fab fa-github"></i> github.com/KanwalDhillon
-          </a>
-          <a href="https://www.linkedin.com/in/kanwaldhillon29" target="_blank" class="contact-item">
-            <i class="fab fa-linkedin"></i> linkedin.com/in/kanwaldhillon29
+          <a class="exploration-card" href="https://www.figma.com/design/1Yk1vf5OVoMRf6LDS2EB1B/Volunteer" target="_blank" rel="noopener noreferrer">
+            <div class="exploration-art volunteer-art"><img src="assets/volunteer.png" width="376" height="285" alt="Volunteer project lotus graphic" loading="lazy"></div>
+            <div class="exploration-copy"><p class="eyebrow">WEB APP · FIGMA WIREFRAMES</p><h4>Volunteer Hub</h4><p>Wireframes and front-end pages for event discovery, registration, and notifications.</p><span class="text-link">Open Figma design <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></span></div>
           </a>
         </div>
       </div>
-    </div>
-    
-    <div class="footer-bottom">
-      <p>&copy; 2025 Creative Portfolio. All Rights Reserved.</p>
-    </div>
-  </footer>
-
+    </section>
+    <section id="about" class="about-section" aria-labelledby="about-title"><div class="wrap about-grid">
+      <div><p class="eyebrow">02 / A LITTLE ABOUT ME</p><h2 id="about-title">Building on a<br><span class="serif">technical foundation.</span></h2><div class="about-mark" aria-hidden="true">k<span>↗</span></div></div>
+      <div class="about-copy"><p class="large-copy">I'm a Bachelor of Computer Information Systems graduate from the University of the Fraser Valley, taking my next steps toward UX/UI and web/app design.</p><p>My university projects are my starting point. I want to bring the problem-solving side of computing into interfaces that are clear, useful, and considerate of the people using them.</p><p>I'm developing my design practice and looking for opportunities to learn, contribute, and grow with a team.</p><div class="toolkit" aria-label="Design and development tools"><span>Figma</span><span>HTML &amp; CSS</span><span>JavaScript</span><span>Webflow</span><span>WordPress</span></div><div class="about-facts"><div><span>FOUNDATION</span><strong>Computer Information Systems</strong></div><div><span>DIRECTION</span><strong>UX/UI · Web &amp; app design</strong></div><div><span>NEXT CHAPTER</span><strong>Junior design opportunities</strong></div></div></div>
+    </div></section>
+    <section id="contact" class="contact-section wrap" aria-labelledby="contact-title"><p class="eyebrow">03 / NEXT STEPS</p><div class="contact-grid"><div><h2 id="contact-title">Let's make<br>the next <span class="serif">connection.</span></h2><p>Have a junior opportunity, a project to discuss,<br class="desktop-break"> or feedback on my work? I'd love to hear from you.</p></div><div class="contact-actions"><a class="button dark" href="mailto:kanwaldhillon0267@gmail.com">Send me an email <span aria-hidden="true">↗</span></a><a class="text-link" href="https://www.linkedin.com/in/kanwaldhillon29/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a><div class="email-row"><span>kanwaldhillon0267@gmail.com</span><button type="button" id="copy-email" aria-label="Copy Kanwal's email address">Copy</button></div></div></div></section>
+  </main>
+  <footer class="wrap site-footer"><span>© 2026 Kanwal Dhillon</span><a href="https://github.com/KanwalDhillon/Portfolio" target="_blank" rel="noopener noreferrer">Explore my GitHub <span aria-hidden="true">↗</span></a><a href="#">Back to top <span aria-hidden="true">↑</span></a></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="case-dialog" class="case-dialog" aria-labelledby="case-title"><div class="case-toolbar"><a href="#work" id="close-case" class="back-link"><span aria-hidden="true">←</span> Back to work</a><span id="case-position"></span><button type="button" id="close-case-icon" class="icon-button" aria-label="Close case study">×</button></div><div id="case-content"></div><div class="case-bottom"><button type="button" id="previous-project" class="button light"><span aria-hidden="true">←</span> Previous project</button><button type="button" id="next-project" class="button dark">Next project <span aria-hidden="true">→</span></button></div></dialog>
 </body>
 </html>
